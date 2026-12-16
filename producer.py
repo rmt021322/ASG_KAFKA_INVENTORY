@@ -9,7 +9,7 @@ producer = KafkaProducer(
     ).encode("utf-8")
 )
 
-inventory_data = [ #실제 입출고와 연결된 현재 재고량
+inventory_data = [ #가상의 현재 재고량_실제 재고와 연결한다고 가정
     {"product": "검정 티셔츠 M", "stock": 50},
     {"product": "검정 티셔츠 M", "stock": 25},
     {"product": "검정 티셔츠 M", "stock": 27},
